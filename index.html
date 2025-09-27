@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#vision">Vision & Mission</a>
+    <a href="#profile">Our Profile</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1 id="greeting">Hi, Guest</h1>
+    <p>Welcome to our company website</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About the Company</h2>
+    <p>
+      Our company is committed to delivering innovative digital solutions 
+      and creating positive impacts for clients across industries.
+    </p>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section id="vision">
+    <h2>Vision & Mission</h2>
+    <p>
+      <b>Vision:</b> To be a leading technology partner trusted worldwide.<br>
+      <b>Mission:</b> Providing quality services and innovative products 
+      that empower businesses to grow sustainably.
+    </p>
+  </section>
+
+  <!-- Profile Section -->
+  <section id="profile">
+    <h2>Our Profile</h2>
+    <div class="profile-card">
+      <h3>John Doe</h3>
+      <p>Software Engineer</p>
+    </div>
+    <div class="profile-card">
+      <h3>Jane Smith</h3>
+      <p>UI/UX Designer</p>
+    </div>
+    <div class="profile-card">
+      <h3>Michael Lee</h3>
+      <p>Project Manager</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>Message Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formOutput"></p>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
